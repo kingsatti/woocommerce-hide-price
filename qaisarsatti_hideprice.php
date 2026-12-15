@@ -3,7 +3,7 @@
  * Plugin Name: Qaisar Satti Hide Price
  * Plugin URI: https://store.qaisarsatti.com
  * Description: Hide Price for not logged in 
- * Version: 1.0.1
+ * Version: 1.0.2
  * Text Domain: Qaisar Satti Store
  * Author: Qaisar Satti
  * Author URI: https://store.qaisarsatti.com
